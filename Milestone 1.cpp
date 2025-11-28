@@ -78,7 +78,7 @@ int main(){
         cout << "\n>> Please enter quiz " << i + 1 << " marks: ";
         cin >> marks[i];
     }
-    //menu function and choice selection made by Omar
+    //menu function loop by Amir and choice selection using switch made by Omar
     do {
         menu();
         cin >> ch;
@@ -112,4 +112,5 @@ int main(){
     } while (ch_out != 'e');
     return 0;
 }
+
 //compiled and debugged by Hadi
